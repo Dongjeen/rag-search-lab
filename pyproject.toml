@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ragsearch"
+version = "0.1.0"
+description = "Keyword, vector and hybrid (RRF) search over Namhae tourist attractions, measured on a labelled query set"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Dongjeen" }]
+dependencies = ["numpy", "pandas", "scikit-learn"]
+
+[project.optional-dependencies]
+embed = ["onnxruntime", "tokenizers", "huggingface_hub"]
+experiments = ["matplotlib"]
+app = ["gradio", "python-dotenv", "openai", "onnxruntime", "tokenizers", "huggingface_hub"]
+dev = ["pytest", "ruff", "rank_bm25", "matplotlib"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F"]

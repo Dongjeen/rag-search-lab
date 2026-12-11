@@ -1,0 +1,49 @@
+qid,type,query,relevant
+n01,name,보리암,133 128
+n02,name,독일마을,98
+n03,name,설리 스카이워크,18
+n04,name,상주은모래비치,146
+n05,name,남해대교,127 138 147
+n06,name,용문사 대웅전,221
+n07,name,유배문학관,92
+n08,name,원예예술촌,91
+n09,name,가천 다랭이마을,118 252
+n10,name,나비생태공원,94
+n11,name,편백자연휴양림,63
+n12,name,충렬사,150 220 127 15
+n13,name,창선삼천포대교,151 119 137
+n14,name,지족해협 죽방렴,148 186 126
+n15,name,관음포 이충무공 유적,254 125
+d01,described,공룡 발자국 화석,218
+d02,described,승마 체험을 할 수 있는 곳,1
+d03,described,패러글라이딩,31
+d04,described,요트 교육을 받을 수 있는 곳,89
+d05,described,폐교를 개조한 복합문화공간,12
+d06,described,냉동창고를 재생한 문화예술공간,149
+d07,described,세계 각국의 탈 전시와 공연,93
+d08,described,태조 이성계가 백일기도를 한 산,128 142 251
+d09,described,조선시대 봉수대,240 242 243
+d10,described,청동기시대 고인돌,239
+d11,described,문어잡이 통발 체험,108
+d12,described,파독 광부와 간호사의 삶,98
+d13,described,유자를 처음 생산한 마을,116
+d14,described,흥선대원군 척화비,233
+d15,described,갯벌 체험,45 46 47
+d16,described,철쭉 군락지,37
+d17,described,드론 체험장,22
+d18,described,해수욕장,27 143 144 145 146 21
+p01,paraphrase,이순신 장군이 전사한 곳,96 254 125
+p02,paraphrase,양에게 먹이를 주는 체험,16 30 95
+p03,paraphrase,바다에서 카누 타기,41 83 86
+p04,paraphrase,파도 타는 법을 배우는 곳,34
+p05,paraphrase,말 타기,1
+p06,paraphrase,남해에서 제일 높은 산,141 37
+p07,paraphrase,옛날에 불을 피워 신호를 보내던 곳,240 242 243
+p08,paraphrase,수백 년 된 큰 나무,152 238 246
+p09,paraphrase,산비탈의 좁은 논이 바다로 이어지는 마을,118 252
+p10,paraphrase,귀양 온 선비들의 문학,92
+p11,paraphrase,피톤치드 가득한 숲에서 쉬기,63 30 29
+p12,paraphrase,바다 위를 걷는 듯한 전망대,25 155 18
+p13,paraphrase,물고기 잡는 전통 어구,148 186 126
+p14,paraphrase,아주 오래전 동물이 남긴 흔적,218
+p15,paraphrase,독일식 집이 모여 있는 마을,98
